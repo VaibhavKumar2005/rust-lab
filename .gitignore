@@ -1,0 +1,7 @@
+**/target/
+**/*.rs.bk
+.vscode/
+.idea/
+.DS_Store
+!.rustlings-state.txt
+experiments/my_project/src/main
