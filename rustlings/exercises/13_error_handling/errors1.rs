@@ -9,10 +9,10 @@ fn generate_nametag_text(name: String) -> Result<String, String> {
         // Empty names aren't allowed
         Err("Empty names aren't allowed".to_string())
     } else {
-        Ok(format!("Hi! My name is {name}"));
+        Ok(format!("Hi! My name is {name}"))
     }
 }
-1
+
 fn main() {
     // You can optionally experiment here.
 }
